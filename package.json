@@ -3,6 +3,9 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=26.15.1"
+  },
   "scripts": {
     "fetch-data": "node scripts/fetch-data.mjs && node scripts/fetch-weather.mjs && node scripts/fetch-spot.mjs",
     "start": "vite",
